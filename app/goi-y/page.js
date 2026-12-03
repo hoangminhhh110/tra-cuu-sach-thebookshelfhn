@@ -4,6 +4,8 @@ import Link from "next/link";
 import Quiz from "@/components/Quiz";
 import { getAllBooks, getAllLists } from "@/lib/books";
 
+export const metadata = { title: "Gợi ý sách · Tra Cứu Sách" };
+
 export default function SuggestPage() {
   const lists = getAllLists();
   return (

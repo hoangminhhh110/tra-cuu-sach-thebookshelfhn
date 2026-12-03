@@ -7,6 +7,12 @@ export function generateStaticParams() {
   return getAllLists().map((l) => ({ slug: l.slug }));
 }
 
+export async function generateMetadata({ params }) {
+  const { slug } = await params;
+  const list = getListBySlug(slug);
+  return { title: list ? `${list.title} · Tra Cứu Sách` : "Không tìm thấy" };
+}
+
 export default async function ListPage({ params }) {
   const { slug } = await params;
   const list = getListBySlug(slug);

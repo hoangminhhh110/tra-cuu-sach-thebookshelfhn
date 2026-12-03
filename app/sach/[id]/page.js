@@ -12,6 +12,13 @@ export function generateStaticParams() {
   return getAllBooks().map((b) => ({ id: b.id }));
 }
 
+// Tiêu đề tab trình duyệt cho từng cuốn, vd. "1984 - George Orwell · Tra Cứu Sách"
+export async function generateMetadata({ params }) {
+  const { id } = await params;
+  const book = getBookById(id);
+  return { title: book ? `${book.title} - ${book.author} · Tra Cứu Sách` : "Không tìm thấy" };
+}
+
 export default async function BookPage({ params }) {
   const { id } = await params; // Next.js 15+ trả params dạng Promise
   const book = getBookById(id);

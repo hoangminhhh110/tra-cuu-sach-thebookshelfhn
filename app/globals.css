@@ -12,12 +12,12 @@
   --bg: #ffffff;
   --soft: #f6f6f6;      /* nền xám rất nhạt cho các ô */
   --text: #222222;
-  --muted: #777777;
+  --muted: #6b6b6b;     /* đủ tương phản (≥ 4.5:1) để người mắt kém vẫn đọc được */
   --accent: #1e2a6e;    /* xanh navy của tiệm (ước từ ảnh chụp logo): tiêu đề, link, giá, nút */
   --accent-dark: #141c4d;
   --topbar: #3a3a3a;    /* dải trên cùng màu xám đậm */
   --band: #f5f5f7;      /* dải xám nhạt chứa đường dẫn "Trang chủ / ..." */
-  --green: #2e8b57;
+  --green: #23744a;
   --border: #e5e5e5;
 }
 
@@ -50,6 +50,7 @@ h1 { font-size: 1.4rem; margin: 0.5rem 0 1rem; }
   display: block; text-align: center; padding: 16px 16px 14px; color: var(--accent);
   font-size: 1.9rem; font-weight: 700; letter-spacing: 0.3em; text-transform: uppercase;
   border-bottom: 1px solid var(--border);
+  text-indent: 0.3em; /* bù khoảng trống mà letter-spacing thêm vào sau chữ cuối, để logo cân giữa */
 }
 .logo small { display: block; font-size: 0.6rem; letter-spacing: 0.4em; font-weight: 500; }
 .header nav { display: flex; justify-content: center; gap: 28px; padding: 12px 16px; max-width: 960px; margin: 0 auto; }

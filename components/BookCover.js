@@ -11,7 +11,8 @@ export default function BookCover({ book, size = "small" }) {
     <div
       className={`cover cover-${size} cover-fake`}
       style={{ background: `hsl(${hash} 45% 38%)` }}
-      aria-label={book.title}
+      role="img"
+      aria-label={`Bìa sách ${book.title}`}
     >
       <span>{book.title}</span>
     </div>
