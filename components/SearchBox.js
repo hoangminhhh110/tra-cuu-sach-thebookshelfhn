@@ -40,7 +40,7 @@ export default function SearchBox({ books }) {
         // Bấm Enter / "Tìm" trên bàn phím điện thoại thì cụp bàn phím xuống để xem kết quả
         onKeyDown={(e) => { if (e.key === "Enter") e.currentTarget.blur(); }}
       />
-      <p className="hint">Không cần gõ dấu, gõ sai một chút cũng được. Ví dụ: “atomic habbit”, “nha gia kim”, “tam ly”.</p>
+      <p className="hint">Không cần gõ dấu, gõ sai một chút cũng được. Ví dụ: “catcher in the rye”, “salinger”, “tam ly”, “romance”.</p>
 
       {query.trim() !== "" && (
         // aria-live: trình đọc màn hình (cho người khiếm thị) sẽ đọc số kết quả khi nó thay đổi

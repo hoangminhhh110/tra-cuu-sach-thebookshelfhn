@@ -2,10 +2,10 @@
 // Đây là Server Component: đọc dữ liệu trên máy chủ rồi đưa cho SearchBox.
 import Link from "next/link";
 import SearchBox from "@/components/SearchBox";
-import { getAllBooks, getAllLists } from "@/lib/books";
+import { getBooksForSearch, getAllLists } from "@/lib/books";
 
 export default function HomePage() {
-  const books = getAllBooks();
+  const books = getBooksForSearch(); // bản rút gọn, nhẹ hơn để gửi xuống trình duyệt
   const lists = getAllLists();
 
   return (
@@ -15,7 +15,7 @@ export default function HomePage() {
 
       <section className="section">
         <h2 className="section-title">Chưa biết đọc gì?</h2>
-        <Link href="/goi-y#quiz" className="quiz-cta">✨ Trả lời 3 câu hỏi, nhận gợi ý sách</Link>
+        <Link href="/goi-y#quiz" className="quiz-cta">✨ Trả lời 2 câu hỏi, nhận gợi ý sách</Link>
         <div className="chips">
           {lists.map((l) => (
             <Link key={l.slug} href={`/danh-sach/${l.slug}`} className="chip">

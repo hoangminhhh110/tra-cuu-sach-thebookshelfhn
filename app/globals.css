@@ -170,3 +170,9 @@ h1 { font-size: 1.4rem; margin: 0.5rem 0 1rem; }
 }
 .option:hover { border-color: var(--accent); color: var(--accent); }
 .btn-secondary { display: inline-block; margin-top: 16px; text-align: center; }
+
+/* Ảnh bìa thật từ web tiệm là ảnh vuông, nền trắng: dùng "contain" để thấy trọn bìa */
+.cover-img { object-fit: contain; background: var(--bg); }
+.price-old { color: var(--muted); font-weight: 400; font-size: 0.85em; margin-left: 8px; }
+.shelf-none { color: var(--muted); }
+.store-link { color: var(--accent); text-decoration: underline; font-size: 0.9rem; }

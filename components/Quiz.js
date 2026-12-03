@@ -1,58 +1,57 @@
 "use client";
-// Quiz 3 câu cho người chưa biết đọc gì. Không dùng AI:
-// chỉ là luật đơn giản "chủ đề + độ khó + độ dài" để lọc sách còn hàng.
+// Quiz 2 câu cho người chưa biết đọc gì. Không dùng AI:
+// chỉ là luật đơn giản "chủ đề + ngân sách" để lọc sách CÒN HÀNG.
 import { useState } from "react";
 import BookCard from "./BookCard";
 
-// Mỗi câu hỏi có danh sách lựa chọn. "value" là thứ ta dùng để lọc.
+// Mỗi lựa chọn chủ đề có danh sách "match": các thể loại hoặc từ khoá (tag trên web tiệm)
+// được tính là đúng chủ đề. Viết thường hết để so sánh cho dễ.
 const QUESTIONS = [
   {
     key: "topic",
     text: "Hôm nay bạn muốn đọc về gì?",
     options: [
-      { label: "📖 Một câu chuyện hay", value: ["Fiction", "Memoir", "Graphic Books"] },
-      { label: "🧠 Hiểu bản thân hơn", value: ["Self-Help", "Psychology"] },
-      { label: "🔭 Thế giới & khoa học", value: ["Science", "History"] },
-      { label: "🤔 Suy ngẫm về cuộc sống", value: ["Philosophy", "Psychology"] },
-      { label: "💼 Tiền & công việc", value: ["Business", "Self-Help"] },
-      { label: "🧒 Cho trẻ em", value: ["Children"] },
+      { label: "📖 Một câu chuyện hay", value: ["fiction", "classic", "romance", "thriller", "historical fiction", "fantasy", "mystery", "graphic books"] },
+      { label: "🧠 Hiểu bản thân hơn", value: ["self-help", "psychology", "mental health", "relationships", "relationship", "personal development"] },
+      { label: "🔭 Thế giới & khoa học", value: ["science", "mathematics", "history", "nonfiction", "non-fiction"] },
+      { label: "🤔 Suy ngẫm về cuộc sống", value: ["philosophy", "spirituality", "memoir", "biography", "poetry"] },
+      { label: "💼 Tiền & công việc", value: ["business", "finance", "investing", "economics"] },
+      { label: "🎨 Nghệ thuật & sáng tạo", value: ["art", "creativity", "fashion", "cooking", "design"] },
+      { label: "🧒 Cho trẻ em", value: ["children's books", "children", "children book", "childrens"] },
     ],
   },
   {
-    key: "level",
-    text: "Bạn thích kiểu đọc nào?",
+    key: "budget",
+    text: "Ngân sách của bạn khoảng bao nhiêu?",
     options: [
-      { label: "☕ Nhẹ nhàng, dễ đọc", value: "easy" },
-      { label: "🌊 Sâu, đáng suy nghĩ", value: "deep" },
-      { label: "🤷 Sao cũng được", value: "any" },
-    ],
-  },
-  {
-    key: "length",
-    text: "Bạn có nhiều thời gian không?",
-    options: [
-      { label: "⏱️ Muốn cuốn mỏng", value: "short" },
-      { label: "📚 Dày cũng không sao", value: "any" },
+      { label: "Dưới 300.000đ", value: [0, 300000] },
+      { label: "300.000đ – 500.000đ", value: [300000, 500000] },
+      { label: "Không quan trọng", value: [0, Infinity] },
     ],
   },
 ];
 
-// Chấm điểm từng cuốn theo câu trả lời, lấy 5 cuốn điểm cao nhất (chỉ sách còn hàng).
+// Sách có thuộc chủ đề không? So thể loại và các từ khoá của sách với danh sách "match".
+function matchesTopic(book, topicWords) {
+  const words = [book.genre, ...(book.keywords ?? [])].map((w) => String(w).toLowerCase());
+  return words.some((w) => topicWords.includes(w));
+}
+
+// Chấm điểm từng cuốn còn hàng, lấy 5 cuốn điểm cao nhất.
 function recommend(books, answers) {
-  const scored = books
-    .filter((b) => b.stock > 0)
+  const [min, max] = answers.budget;
+  return books
+    .filter((b) => b.stock > 0 && matchesTopic(b, answers.topic))
     .map((b) => {
       let score = 0;
-      if (answers.topic.includes(b.genre)) score += 10;
-      if (answers.level === "any" || b.level === answers.level) score += 3;
-      else if (b.level === "medium") score += 1; // "vừa" thì gần với cả hai
-      if (answers.length === "short" && b.pages <= 260) score += 3;
-      if (b.tags.includes("beginner")) score += 1;
+      if (b.price >= min && b.price < max) score += 10;  // đúng ngân sách
+      if ((b.tags ?? []).includes("staff-pick")) score += 3; // chủ tiệm chọn
+      if (b.compareAtPrice > b.price) score += 1;          // đang giảm giá
       return { b, score };
     })
-    .filter((x) => x.score >= 10) // phải đúng chủ đề
-    .sort((x, y) => y.score - x.score);
-  return scored.slice(0, 5).map((x) => x.b);
+    .sort((x, y) => y.score - x.score || x.b.price - y.b.price)
+    .slice(0, 5)
+    .map((x) => x.b);
 }
 
 export default function Quiz({ books }) {
