@@ -5,8 +5,8 @@
 // Cách chạy:   npm run import-csv -- duong-dan/sach.csv
 //
 // File CSV cần dòng tiêu đề đúng các cột (thứ tự không quan trọng):
-// id,title,titleVi,author,genre,price,stock,shelfId,level,pages,tags,cover,description
-//  - tags: cách nhau bởi dấu | , ví dụ: beginner|gift
+// id,title,titleVi,author,genre,keywords,price,compareAtPrice,stock,shelfId,level,pages,tags,cover,url,description
+//  - keywords, tags: cách nhau bởi dấu | , ví dụ: psychology|self-help
 //  - Mở Excel -> Save As -> "CSV UTF-8" để giữ tiếng Việt.
 // ============================================================
 import fs from "node:fs";
@@ -49,13 +49,16 @@ const books = lines.map((line, n) => {
     titleVi: row.titleVi || "",
     author: row.author,
     genre: row.genre,
+    keywords: row.keywords ? row.keywords.split("|").map((t) => t.trim().toLowerCase()) : [],
     price: Number(row.price) || 0,   // chữ -> số
+    compareAtPrice: Number(row.compareAtPrice) || 0,
     stock: Number(row.stock) || 0,
     shelfId: row.shelfId,
     level: row.level || "medium",
     pages: Number(row.pages) || 0,
     tags: row.tags ? row.tags.split("|").map((t) => t.trim()) : [],
     cover: row.cover || "",
+    url: row.url || "",
     description: row.description || "",
   };
 });

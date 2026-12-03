@@ -1,30 +1,6 @@
 [
-  {
-    "slug": "moi-bat-dau-doc",
-    "title": "Mới bắt đầu đọc",
-    "emoji": "🌱",
-    "note": "Dễ đọc, cuốn hút, không cần nền tảng gì.",
-    "tag": "beginner"
-  },
-  {
-    "slug": "sach-ngan",
-    "title": "Sách ngắn",
-    "emoji": "⏱️",
-    "note": "Đọc xong trong một hai buổi cà phê.",
-    "tag": "short"
-  },
-  {
-    "slug": "de-tang",
-    "title": "Để tặng",
-    "emoji": "🎁",
-    "note": "Những cuốn chủ tiệm hay chọn làm quà.",
-    "tag": "gift"
-  },
-  {
-    "slug": "kinh-dien",
-    "title": "Kinh điển",
-    "emoji": "🏛️",
-    "note": "Những cuốn ai cũng nên đọc một lần.",
-    "tag": "classic"
-  }
+  { "slug": "moi-ve", "title": "Mới về", "emoji": "🆕", "note": "Những cuốn tiệm vừa nhập, đang còn hàng.", "rule": "new" },
+  { "slug": "chu-tiem-chon", "title": "Chủ tiệm chọn", "emoji": "⭐", "note": "Những cuốn chủ tiệm tâm đắc.", "rule": "tag:staff-pick" },
+  { "slug": "dang-giam-gia", "title": "Đang giảm giá", "emoji": "🏷️", "note": "Sách đang có giá tốt.", "rule": "sale" },
+  { "slug": "duoi-300k", "title": "Dưới 300.000đ", "emoji": "💸", "note": "Sách hay mà nhẹ ví, đang còn hàng.", "rule": "under:300000" }
 ]

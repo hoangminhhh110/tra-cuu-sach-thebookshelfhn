@@ -1,33 +1,15 @@
-id,title,titleVi,author,genre,price,stock,shelfId,level,pages,tags,cover,description
-the-alchemist,The Alchemist,Nhà Giả Kim,Paulo Coelho,Fiction,185000,4,A1,easy,208,beginner|short|gift,,Câu chuyện ngắn về chàng chăn cừu đi tìm kho báu và ước mơ của mình.
-1984,1984,,George Orwell,Fiction,210000,3,A1,deep,328,classic,,Tiểu thuyết kinh điển về một xã hội bị giám sát toàn diện.
-norwegian-wood,Norwegian Wood,Rừng Na Uy,Haruki Murakami,Fiction,265000,2,A2,medium,400,gift,,Chuyện tình buồn và tuổi trẻ ở Tokyo những năm 1960.
-klara-and-the-sun,Klara and the Sun,,Kazuo Ishiguro,Fiction,295000,0,A2,medium,320,,,Một robot bạn đồng hành quan sát thế giới con người.
-the-little-prince,The Little Prince,Hoàng Tử Bé,Antoine de Saint-Exupéry,Children,120000,6,E1,easy,96,beginner|short|gift,,"Truyện ngắn đẹp đẽ về tình bạn, dành cho cả trẻ em và người lớn."
-animal-farm,Animal Farm,Trại Súc Vật,George Orwell,Fiction,145000,5,A1,easy,112,short|classic|beginner,,Ngụ ngôn ngắn về quyền lực qua câu chuyện một trang trại.
-of-mice-and-men,Of Mice and Men,,John Steinbeck,Fiction,150000,2,A1,easy,112,short|classic,,Tình bạn của hai người lao động nghèo thời Đại khủng hoảng.
-project-hail-mary,Project Hail Mary,,Andy Weir,Fiction,320000,3,A3,easy,496,gift,,"Phiêu lưu khoa học viễn tưởng hài hước, cuốn từ trang đầu."
-atomic-habits,Atomic Habits,Thay Đổi Tí Hon Hiệu Quả Bất Ngờ,James Clear,Self-Help,280000,8,B1,easy,320,beginner|gift,,Cách xây dựng thói quen tốt bằng những thay đổi rất nhỏ.
-deep-work,Deep Work,,Cal Newport,Self-Help,265000,3,B1,medium,304,,,Làm việc tập trung sâu trong thế giới đầy xao nhãng.
-mans-search-for-meaning,Man's Search for Meaning,Đi Tìm Lẽ Sống,Viktor E. Frankl,Psychology,175000,4,B3,medium,184,short|gift,,Hồi ký trại tập trung và bài học về ý nghĩa cuộc sống.
-the-courage-to-be-disliked,The Courage to Be Disliked,Dám Bị Ghét,"Ichiro Kishimi, Fumitake Koga",Self-Help,240000,5,B1,easy,288,beginner,,Đối thoại dễ đọc về tâm lý học Adler và cách sống tự do.
-thinking-fast-and-slow,"Thinking, Fast and Slow",Tư Duy Nhanh Và Chậm,Daniel Kahneman,Psychology,350000,2,B3,deep,512,,,Hai hệ thống tư duy và những thiên kiến của não bộ.
-quiet,Quiet,,Susan Cain,Psychology,270000,0,B3,medium,368,,,Sức mạnh của người hướng nội trong thế giới ồn ào.
-sapiens,Sapiens: A Brief History of Humankind,Sapiens: Lược Sử Loài Người,Yuval Noah Harari,History,340000,6,C2,medium,464,gift|beginner,,Lịch sử loài người kể theo cách cuốn hút và dễ hiểu.
-guns-germs-and-steel,"Guns, Germs, and Steel",,Jared Diamond,History,360000,1,C2,deep,528,,,Vì sao các nền văn minh phát triển không đồng đều.
-a-brief-history-of-time,A Brief History of Time,,Stephen Hawking,Science,230000,3,C1,medium,256,classic,,"Vũ trụ, lỗ đen và thời gian, viết cho người không chuyên."
-the-selfish-gene,The Selfish Gene,,Richard Dawkins,Science,290000,2,C1,deep,544,,,Tiến hoá nhìn từ góc độ của gen.
-cosmos,Cosmos,,Carl Sagan,Science,310000,2,C1,medium,432,gift,,Hành trình kỳ thú qua vũ trụ và lịch sử khoa học.
-meditations,Meditations,,Marcus Aurelius,Philosophy,160000,5,D1,medium,256,classic|short,,Ghi chép của một hoàng đế La Mã về triết học Khắc kỷ.
-sophies-world,Sophie's World,Thế Giới Của Sophie,Jostein Gaarder,Philosophy,250000,3,D1,easy,528,beginner,,Tiểu thuyết dẫn bạn đi qua lịch sử triết học phương Tây.
-the-myth-of-sisyphus,The Myth of Sisyphus,,Albert Camus,Philosophy,170000,1,D1,deep,192,short,,Tiểu luận về sự phi lý và cách sống giữa nó.
-zero-to-one,Zero to One,,Peter Thiel,Business,230000,4,B2,easy,224,short,,Ghi chú về khởi nghiệp và cách tạo ra điều mới.
-the-psychology-of-money,The Psychology of Money,Tâm Lý Học Về Tiền,Morgan Housel,Business,220000,7,B2,easy,256,beginner|gift|short,,Những câu chuyện ngắn về cách con người nghĩ về tiền.
-shoe-dog,Shoe Dog,Gã Nghiện Giày,Phil Knight,Business,275000,2,B2,easy,400,gift,,"Hồi ký nhà sáng lập Nike, đọc như tiểu thuyết."
-good-to-great,Good to Great,,Jim Collins,Business,300000,0,B2,medium,320,,,Điều gì giúp công ty bình thường trở nên vĩ đại.
-maus,Maus,,Art Spiegelman,Graphic Books,420000,2,E2,medium,296,gift,,Truyện tranh đoạt giải Pulitzer về Holocaust.
-persepolis,Persepolis,,Marjane Satrapi,Graphic Books,360000,3,E2,easy,352,beginner,,Tự truyện tranh về tuổi thơ ở Iran thời cách mạng.
-the-very-hungry-caterpillar,The Very Hungry Caterpillar,,Eric Carle,Children,150000,5,E1,easy,26,short|gift,,Sách tranh kinh điển cho bé về chú sâu háu ăn.
-harry-potter-1,Harry Potter and the Philosopher's Stone,Harry Potter Và Hòn Đá Phù Thủy,J.K. Rowling,Children,230000,6,E1,easy,352,beginner|gift,,Cậu bé phù thuỷ và năm đầu tiên ở Hogwarts.
-the-midnight-library,The Midnight Library,Thư Viện Nửa Đêm,Matt Haig,Fiction,245000,4,A3,easy,304,beginner|gift,,"Thư viện giữa sự sống và cái chết, nơi mỗi cuốn sách là một cuộc đời khác."
-educated,Educated,,Tara Westover,Memoir,285000,3,C3,medium,352,gift,,Hồi ký về cô gái lớn lên không đến trường và hành trình tự học.
+id,title,titleVi,author,genre,keywords,price,compareAtPrice,stock,shelfId,level,pages,tags,cover,url,description
+vietnamese-folk-paintings,Vietnamese Folk Paintings,,Artbook,Art,folk tales|art|vietnam,500000,0,2,,medium,0,,https://bizweb.dktcdn.net/100/431/180/products/tbs-2026-10-13t220752-882-1791904078508.png?v=1791904083820,https://www.thebookshelf.vn/vietnamese-folk-paintings,
+discourse-on-method-and-meditations,Discourse on Method and Meditations,,René Descartes,Philosophy,classics|school|book|science|france|nonfiction|17th century|philosophy,300000,0,1,,medium,0,,https://bizweb.dktcdn.net/100/431/180/products/tbs-2026-10-10t105122-651-1791604473151.png?v=1791604478033,https://www.thebookshelf.vn/discourse-on-method-and-meditations,
+a-random-walk-down-wall-street,An Analysis of Burton G. Malkiel's A Random Walk Down Wall Street,,Nicholas Burton,Finance,book|investing|finance,330000,0,1,,medium,0,,https://bizweb.dktcdn.net/100/431/180/products/tbs-2026-10-10t105735-597-1791604739000.png?v=1791604744570,https://www.thebookshelf.vn/a-random-walk-down-wall-street,
+introduction-to-topology,Introduction to Topology: Third Edition,,Bert Mendelson,Mathematics,mathematics|book,490000,0,1,,medium,0,,https://bizweb.dktcdn.net/100/431/180/products/tbs-2026-10-10t110049-598-1791604900170.png?v=1791604907110,https://www.thebookshelf.vn/introduction-to-topology,
+one-day-1,One Day,,David Nicholls,Romance,chick lit|romance|contemporary|fiction|book|adult,300000,0,0,,medium,0,,https://bizweb.dktcdn.net/100/431/180/products/tbs-2026-10-10t110428-659-1791605107542.png?v=1791605113400,https://www.thebookshelf.vn/one-day-1,
+the-second-mountain,The Second Mountain: The Quest for a Moral Life,,David Brooks,Non-fiction,book|nonfiction|philosophy,400000,0,0,,medium,0,,https://bizweb.dktcdn.net/100/431/180/products/tbs-2026-10-06t172932-355-1791282654129.png?v=1791282660763,https://www.thebookshelf.vn/the-second-mountain,
+my-cat-like-to-hide,My Cat Likes to Hide in Boxes,,Eve Sutton,Children's Books,pets|cats|childrens|fiction|children book|animals|poetry,260000,0,1,,medium,0,,https://bizweb.dktcdn.net/100/431/180/products/tbs-2026-10-06t173147-681-1791282853673.png?v=1791282856883,https://www.thebookshelf.vn/my-cat-like-to-hide,
+whole-again,Whole Again: Healing Your Heart and Rediscovering Your True Self After Toxic Relationships and Emotional Abuse,,Jackson MacKenzie,Non-fiction,relationships|self-help|psychology|mental health|book|nonfiction|personal development,500000,0,1,,medium,0,,https://bizweb.dktcdn.net/100/431/180/products/tbs-2026-10-06t175113-354-1791283919210.png?v=1791284592497,https://www.thebookshelf.vn/whole-again,
+love-is-letting-go,Love is Letting Go of Fear,,Gerald G. Jampolsky,Non-fiction,love|relationships|self-help|psychology|book|sprituality|nonfiction|philosophy,400000,0,0,,medium,0,,https://bizweb.dktcdn.net/100/431/180/products/tbs-2026-10-06t175633-990-1791284236586.png?v=1791284562007,https://www.thebookshelf.vn/love-is-letting-go,
+gone-before-goodbye,Gone Before Goodbye,,"Reese Witherspoon, Harlan Coben",Thriller,mystery|fiction|book|thriller|suspense|mystery thriller,415000,0,1,,medium,0,,https://bizweb.dktcdn.net/100/431/180/products/tbs-2026-10-06t180406-627-1791284712398.png?v=1791284717827,https://www.thebookshelf.vn/gone-before-goodbye,
+the-art-of-thinking-clearly,The Art of Thinking Clearly,,,Non-fiction,book|psychology|self-help,260000,0,0,,medium,0,,https://bizweb.dktcdn.net/100/431/180/products/thinking-clearly.png?v=1629020249303,https://www.thebookshelf.vn/the-art-of-thinking-clearly,
+kiki-s-delivery-service,Kiki's Delivery Service,,,Fiction,book|children|children book|fantasy|fiction|japan,350000,0,0,,medium,0,,https://bizweb.dktcdn.net/100/431/180/products/kiki.png?v=1629025665753,https://www.thebookshelf.vn/kiki-s-delivery-service,
+the-catcher-in-the-rye,The Catcher in the Rye,,J. D. Salinger,Classic,book|classic|fiction|young adult,280000,0,0,,medium,0,,https://bizweb.dktcdn.net/100/431/180/products/the-catcher-in-the-rye.png?v=1629026734090,https://www.thebookshelf.vn/the-catcher-in-the-rye,
+the-subtle-art-of-not-giving-a-f-ck,The Subtle Art of Not Giving A F*ck,,,Self-help,book|humor|self-help,400000,0,0,,medium,0,,https://bizweb.dktcdn.net/100/431/180/products/subtlea-rt.png?v=1629032227457,https://www.thebookshelf.vn/the-subtle-art-of-not-giving-a-f-ck,

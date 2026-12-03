@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "import-csv": "node scripts/csv-to-json.mjs"
+    "import-csv": "node scripts/csv-to-json.mjs",
+    "import-sapo": "node scripts/import-sapo.mjs"
   },
   "dependencies": {
     "next": "16.5.0",
