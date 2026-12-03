@@ -1,0 +1,86 @@
+[
+  {
+    "id": "A1",
+    "name": "Kinh điển",
+    "floor": 1,
+    "zone": "Tiểu thuyết",
+    "map": null
+  },
+  {
+    "id": "A2",
+    "name": "Văn học Nhật",
+    "floor": 1,
+    "zone": "Tiểu thuyết",
+    "map": null
+  },
+  {
+    "id": "A3",
+    "name": "Sách mới",
+    "floor": 1,
+    "zone": "Tiểu thuyết",
+    "map": null
+  },
+  {
+    "id": "B1",
+    "name": "Phát triển bản thân",
+    "floor": 2,
+    "zone": "Kỹ năng & Kinh doanh & Tâm lý",
+    "map": null
+  },
+  {
+    "id": "B2",
+    "name": "Kinh doanh",
+    "floor": 2,
+    "zone": "Kỹ năng & Kinh doanh & Tâm lý",
+    "map": null
+  },
+  {
+    "id": "B3",
+    "name": "Tâm lý học",
+    "floor": 2,
+    "zone": "Kỹ năng & Kinh doanh & Tâm lý",
+    "map": null
+  },
+  {
+    "id": "C1",
+    "name": "Khoa học",
+    "floor": 2,
+    "zone": "Khoa học & Lịch sử",
+    "map": null
+  },
+  {
+    "id": "C2",
+    "name": "Lịch sử",
+    "floor": 2,
+    "zone": "Khoa học & Lịch sử",
+    "map": null
+  },
+  {
+    "id": "C3",
+    "name": "Hồi ký",
+    "floor": 2,
+    "zone": "Khoa học & Lịch sử",
+    "map": null
+  },
+  {
+    "id": "D1",
+    "name": "Triết học",
+    "floor": 2,
+    "zone": "Triết học",
+    "map": null
+  },
+  {
+    "id": "E1",
+    "name": "Thiếu nhi",
+    "floor": 1,
+    "zone": "Thiếu nhi & Truyện tranh",
+    "map": null
+  },
+  {
+    "id": "E2",
+    "name": "Truyện tranh",
+    "floor": 1,
+    "zone": "Thiếu nhi & Truyện tranh",
+    "map": null
+  }
+]

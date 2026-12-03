@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "moi-bat-dau-doc",
+    "title": "Mới bắt đầu đọc",
+    "emoji": "🌱",
+    "note": "Dễ đọc, cuốn hút, không cần nền tảng gì.",
+    "tag": "beginner"
+  },
+  {
+    "slug": "sach-ngan",
+    "title": "Sách ngắn",
+    "emoji": "⏱️",
+    "note": "Đọc xong trong một hai buổi cà phê.",
+    "tag": "short"
+  },
+  {
+    "slug": "de-tang",
+    "title": "Để tặng",
+    "emoji": "🎁",
+    "note": "Những cuốn chủ tiệm hay chọn làm quà.",
+    "tag": "gift"
+  },
+  {
+    "slug": "kinh-dien",
+    "title": "Kinh điển",
+    "emoji": "🏛️",
+    "note": "Những cuốn ai cũng nên đọc một lần.",
+    "tag": "classic"
+  }
+]

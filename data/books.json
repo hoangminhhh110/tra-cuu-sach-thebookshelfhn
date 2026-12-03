@@ -1,0 +1,548 @@
+[
+  {
+    "id": "the-alchemist",
+    "title": "The Alchemist",
+    "titleVi": "Nhà Giả Kim",
+    "author": "Paulo Coelho",
+    "genre": "Fiction",
+    "price": 185000,
+    "stock": 4,
+    "shelfId": "A1",
+    "level": "easy",
+    "pages": 208,
+    "tags": [
+      "beginner",
+      "short",
+      "gift"
+    ],
+    "cover": "",
+    "description": "Câu chuyện ngắn về chàng chăn cừu đi tìm kho báu và ước mơ của mình."
+  },
+  {
+    "id": "1984",
+    "title": "1984",
+    "titleVi": "",
+    "author": "George Orwell",
+    "genre": "Fiction",
+    "price": 210000,
+    "stock": 3,
+    "shelfId": "A1",
+    "level": "deep",
+    "pages": 328,
+    "tags": [
+      "classic"
+    ],
+    "cover": "",
+    "description": "Tiểu thuyết kinh điển về một xã hội bị giám sát toàn diện."
+  },
+  {
+    "id": "norwegian-wood",
+    "title": "Norwegian Wood",
+    "titleVi": "Rừng Na Uy",
+    "author": "Haruki Murakami",
+    "genre": "Fiction",
+    "price": 265000,
+    "stock": 2,
+    "shelfId": "A2",
+    "level": "medium",
+    "pages": 400,
+    "tags": [
+      "gift"
+    ],
+    "cover": "",
+    "description": "Chuyện tình buồn và tuổi trẻ ở Tokyo những năm 1960."
+  },
+  {
+    "id": "klara-and-the-sun",
+    "title": "Klara and the Sun",
+    "titleVi": "",
+    "author": "Kazuo Ishiguro",
+    "genre": "Fiction",
+    "price": 295000,
+    "stock": 0,
+    "shelfId": "A2",
+    "level": "medium",
+    "pages": 320,
+    "tags": [],
+    "cover": "",
+    "description": "Một robot bạn đồng hành quan sát thế giới con người."
+  },
+  {
+    "id": "the-little-prince",
+    "title": "The Little Prince",
+    "titleVi": "Hoàng Tử Bé",
+    "author": "Antoine de Saint-Exupéry",
+    "genre": "Children",
+    "price": 120000,
+    "stock": 6,
+    "shelfId": "E1",
+    "level": "easy",
+    "pages": 96,
+    "tags": [
+      "beginner",
+      "short",
+      "gift"
+    ],
+    "cover": "",
+    "description": "Truyện ngắn đẹp đẽ về tình bạn, dành cho cả trẻ em và người lớn."
+  },
+  {
+    "id": "animal-farm",
+    "title": "Animal Farm",
+    "titleVi": "Trại Súc Vật",
+    "author": "George Orwell",
+    "genre": "Fiction",
+    "price": 145000,
+    "stock": 5,
+    "shelfId": "A1",
+    "level": "easy",
+    "pages": 112,
+    "tags": [
+      "short",
+      "classic",
+      "beginner"
+    ],
+    "cover": "",
+    "description": "Ngụ ngôn ngắn về quyền lực qua câu chuyện một trang trại."
+  },
+  {
+    "id": "of-mice-and-men",
+    "title": "Of Mice and Men",
+    "titleVi": "",
+    "author": "John Steinbeck",
+    "genre": "Fiction",
+    "price": 150000,
+    "stock": 2,
+    "shelfId": "A1",
+    "level": "easy",
+    "pages": 112,
+    "tags": [
+      "short",
+      "classic"
+    ],
+    "cover": "",
+    "description": "Tình bạn của hai người lao động nghèo thời Đại khủng hoảng."
+  },
+  {
+    "id": "project-hail-mary",
+    "title": "Project Hail Mary",
+    "titleVi": "",
+    "author": "Andy Weir",
+    "genre": "Fiction",
+    "price": 320000,
+    "stock": 3,
+    "shelfId": "A3",
+    "level": "easy",
+    "pages": 496,
+    "tags": [
+      "gift"
+    ],
+    "cover": "",
+    "description": "Phiêu lưu khoa học viễn tưởng hài hước, cuốn từ trang đầu."
+  },
+  {
+    "id": "atomic-habits",
+    "title": "Atomic Habits",
+    "titleVi": "Thay Đổi Tí Hon Hiệu Quả Bất Ngờ",
+    "author": "James Clear",
+    "genre": "Self-Help",
+    "price": 280000,
+    "stock": 8,
+    "shelfId": "B1",
+    "level": "easy",
+    "pages": 320,
+    "tags": [
+      "beginner",
+      "gift"
+    ],
+    "cover": "",
+    "description": "Cách xây dựng thói quen tốt bằng những thay đổi rất nhỏ."
+  },
+  {
+    "id": "deep-work",
+    "title": "Deep Work",
+    "titleVi": "",
+    "author": "Cal Newport",
+    "genre": "Self-Help",
+    "price": 265000,
+    "stock": 3,
+    "shelfId": "B1",
+    "level": "medium",
+    "pages": 304,
+    "tags": [],
+    "cover": "",
+    "description": "Làm việc tập trung sâu trong thế giới đầy xao nhãng."
+  },
+  {
+    "id": "mans-search-for-meaning",
+    "title": "Man's Search for Meaning",
+    "titleVi": "Đi Tìm Lẽ Sống",
+    "author": "Viktor E. Frankl",
+    "genre": "Psychology",
+    "price": 175000,
+    "stock": 4,
+    "shelfId": "B3",
+    "level": "medium",
+    "pages": 184,
+    "tags": [
+      "short",
+      "gift"
+    ],
+    "cover": "",
+    "description": "Hồi ký trại tập trung và bài học về ý nghĩa cuộc sống."
+  },
+  {
+    "id": "the-courage-to-be-disliked",
+    "title": "The Courage to Be Disliked",
+    "titleVi": "Dám Bị Ghét",
+    "author": "Ichiro Kishimi, Fumitake Koga",
+    "genre": "Self-Help",
+    "price": 240000,
+    "stock": 5,
+    "shelfId": "B1",
+    "level": "easy",
+    "pages": 288,
+    "tags": [
+      "beginner"
+    ],
+    "cover": "",
+    "description": "Đối thoại dễ đọc về tâm lý học Adler và cách sống tự do."
+  },
+  {
+    "id": "thinking-fast-and-slow",
+    "title": "Thinking, Fast and Slow",
+    "titleVi": "Tư Duy Nhanh Và Chậm",
+    "author": "Daniel Kahneman",
+    "genre": "Psychology",
+    "price": 350000,
+    "stock": 2,
+    "shelfId": "B3",
+    "level": "deep",
+    "pages": 512,
+    "tags": [],
+    "cover": "",
+    "description": "Hai hệ thống tư duy và những thiên kiến của não bộ."
+  },
+  {
+    "id": "quiet",
+    "title": "Quiet",
+    "titleVi": "",
+    "author": "Susan Cain",
+    "genre": "Psychology",
+    "price": 270000,
+    "stock": 0,
+    "shelfId": "B3",
+    "level": "medium",
+    "pages": 368,
+    "tags": [],
+    "cover": "",
+    "description": "Sức mạnh của người hướng nội trong thế giới ồn ào."
+  },
+  {
+    "id": "sapiens",
+    "title": "Sapiens: A Brief History of Humankind",
+    "titleVi": "Sapiens: Lược Sử Loài Người",
+    "author": "Yuval Noah Harari",
+    "genre": "History",
+    "price": 340000,
+    "stock": 6,
+    "shelfId": "C2",
+    "level": "medium",
+    "pages": 464,
+    "tags": [
+      "gift",
+      "beginner"
+    ],
+    "cover": "",
+    "description": "Lịch sử loài người kể theo cách cuốn hút và dễ hiểu."
+  },
+  {
+    "id": "guns-germs-and-steel",
+    "title": "Guns, Germs, and Steel",
+    "titleVi": "",
+    "author": "Jared Diamond",
+    "genre": "History",
+    "price": 360000,
+    "stock": 1,
+    "shelfId": "C2",
+    "level": "deep",
+    "pages": 528,
+    "tags": [],
+    "cover": "",
+    "description": "Vì sao các nền văn minh phát triển không đồng đều."
+  },
+  {
+    "id": "a-brief-history-of-time",
+    "title": "A Brief History of Time",
+    "titleVi": "",
+    "author": "Stephen Hawking",
+    "genre": "Science",
+    "price": 230000,
+    "stock": 3,
+    "shelfId": "C1",
+    "level": "medium",
+    "pages": 256,
+    "tags": [
+      "classic"
+    ],
+    "cover": "",
+    "description": "Vũ trụ, lỗ đen và thời gian, viết cho người không chuyên."
+  },
+  {
+    "id": "the-selfish-gene",
+    "title": "The Selfish Gene",
+    "titleVi": "",
+    "author": "Richard Dawkins",
+    "genre": "Science",
+    "price": 290000,
+    "stock": 2,
+    "shelfId": "C1",
+    "level": "deep",
+    "pages": 544,
+    "tags": [],
+    "cover": "",
+    "description": "Tiến hoá nhìn từ góc độ của gen."
+  },
+  {
+    "id": "cosmos",
+    "title": "Cosmos",
+    "titleVi": "",
+    "author": "Carl Sagan",
+    "genre": "Science",
+    "price": 310000,
+    "stock": 2,
+    "shelfId": "C1",
+    "level": "medium",
+    "pages": 432,
+    "tags": [
+      "gift"
+    ],
+    "cover": "",
+    "description": "Hành trình kỳ thú qua vũ trụ và lịch sử khoa học."
+  },
+  {
+    "id": "meditations",
+    "title": "Meditations",
+    "titleVi": "",
+    "author": "Marcus Aurelius",
+    "genre": "Philosophy",
+    "price": 160000,
+    "stock": 5,
+    "shelfId": "D1",
+    "level": "medium",
+    "pages": 256,
+    "tags": [
+      "classic",
+      "short"
+    ],
+    "cover": "",
+    "description": "Ghi chép của một hoàng đế La Mã về triết học Khắc kỷ."
+  },
+  {
+    "id": "sophies-world",
+    "title": "Sophie's World",
+    "titleVi": "Thế Giới Của Sophie",
+    "author": "Jostein Gaarder",
+    "genre": "Philosophy",
+    "price": 250000,
+    "stock": 3,
+    "shelfId": "D1",
+    "level": "easy",
+    "pages": 528,
+    "tags": [
+      "beginner"
+    ],
+    "cover": "",
+    "description": "Tiểu thuyết dẫn bạn đi qua lịch sử triết học phương Tây."
+  },
+  {
+    "id": "the-myth-of-sisyphus",
+    "title": "The Myth of Sisyphus",
+    "titleVi": "",
+    "author": "Albert Camus",
+    "genre": "Philosophy",
+    "price": 170000,
+    "stock": 1,
+    "shelfId": "D1",
+    "level": "deep",
+    "pages": 192,
+    "tags": [
+      "short"
+    ],
+    "cover": "",
+    "description": "Tiểu luận về sự phi lý và cách sống giữa nó."
+  },
+  {
+    "id": "zero-to-one",
+    "title": "Zero to One",
+    "titleVi": "",
+    "author": "Peter Thiel",
+    "genre": "Business",
+    "price": 230000,
+    "stock": 4,
+    "shelfId": "B2",
+    "level": "easy",
+    "pages": 224,
+    "tags": [
+      "short"
+    ],
+    "cover": "",
+    "description": "Ghi chú về khởi nghiệp và cách tạo ra điều mới."
+  },
+  {
+    "id": "the-psychology-of-money",
+    "title": "The Psychology of Money",
+    "titleVi": "Tâm Lý Học Về Tiền",
+    "author": "Morgan Housel",
+    "genre": "Business",
+    "price": 220000,
+    "stock": 7,
+    "shelfId": "B2",
+    "level": "easy",
+    "pages": 256,
+    "tags": [
+      "beginner",
+      "gift",
+      "short"
+    ],
+    "cover": "",
+    "description": "Những câu chuyện ngắn về cách con người nghĩ về tiền."
+  },
+  {
+    "id": "shoe-dog",
+    "title": "Shoe Dog",
+    "titleVi": "Gã Nghiện Giày",
+    "author": "Phil Knight",
+    "genre": "Business",
+    "price": 275000,
+    "stock": 2,
+    "shelfId": "B2",
+    "level": "easy",
+    "pages": 400,
+    "tags": [
+      "gift"
+    ],
+    "cover": "",
+    "description": "Hồi ký nhà sáng lập Nike, đọc như tiểu thuyết."
+  },
+  {
+    "id": "good-to-great",
+    "title": "Good to Great",
+    "titleVi": "",
+    "author": "Jim Collins",
+    "genre": "Business",
+    "price": 300000,
+    "stock": 0,
+    "shelfId": "B2",
+    "level": "medium",
+    "pages": 320,
+    "tags": [],
+    "cover": "",
+    "description": "Điều gì giúp công ty bình thường trở nên vĩ đại."
+  },
+  {
+    "id": "maus",
+    "title": "Maus",
+    "titleVi": "",
+    "author": "Art Spiegelman",
+    "genre": "Graphic Books",
+    "price": 420000,
+    "stock": 2,
+    "shelfId": "E2",
+    "level": "medium",
+    "pages": 296,
+    "tags": [
+      "gift"
+    ],
+    "cover": "",
+    "description": "Truyện tranh đoạt giải Pulitzer về Holocaust."
+  },
+  {
+    "id": "persepolis",
+    "title": "Persepolis",
+    "titleVi": "",
+    "author": "Marjane Satrapi",
+    "genre": "Graphic Books",
+    "price": 360000,
+    "stock": 3,
+    "shelfId": "E2",
+    "level": "easy",
+    "pages": 352,
+    "tags": [
+      "beginner"
+    ],
+    "cover": "",
+    "description": "Tự truyện tranh về tuổi thơ ở Iran thời cách mạng."
+  },
+  {
+    "id": "the-very-hungry-caterpillar",
+    "title": "The Very Hungry Caterpillar",
+    "titleVi": "",
+    "author": "Eric Carle",
+    "genre": "Children",
+    "price": 150000,
+    "stock": 5,
+    "shelfId": "E1",
+    "level": "easy",
+    "pages": 26,
+    "tags": [
+      "short",
+      "gift"
+    ],
+    "cover": "",
+    "description": "Sách tranh kinh điển cho bé về chú sâu háu ăn."
+  },
+  {
+    "id": "harry-potter-1",
+    "title": "Harry Potter and the Philosopher's Stone",
+    "titleVi": "Harry Potter Và Hòn Đá Phù Thủy",
+    "author": "J.K. Rowling",
+    "genre": "Children",
+    "price": 230000,
+    "stock": 6,
+    "shelfId": "E1",
+    "level": "easy",
+    "pages": 352,
+    "tags": [
+      "beginner",
+      "gift"
+    ],
+    "cover": "",
+    "description": "Cậu bé phù thuỷ và năm đầu tiên ở Hogwarts."
+  },
+  {
+    "id": "the-midnight-library",
+    "title": "The Midnight Library",
+    "titleVi": "Thư Viện Nửa Đêm",
+    "author": "Matt Haig",
+    "genre": "Fiction",
+    "price": 245000,
+    "stock": 4,
+    "shelfId": "A3",
+    "level": "easy",
+    "pages": 304,
+    "tags": [
+      "beginner",
+      "gift"
+    ],
+    "cover": "",
+    "description": "Thư viện giữa sự sống và cái chết, nơi mỗi cuốn sách là một cuộc đời khác."
+  },
+  {
+    "id": "educated",
+    "title": "Educated",
+    "titleVi": "",
+    "author": "Tara Westover",
+    "genre": "Memoir",
+    "price": 285000,
+    "stock": 3,
+    "shelfId": "C3",
+    "level": "medium",
+    "pages": 352,
+    "tags": [
+      "gift"
+    ],
+    "cover": "",
+    "description": "Hồi ký về cô gái lớn lên không đến trường và hành trình tự học."
+  }
+]
