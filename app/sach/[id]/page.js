@@ -42,6 +42,13 @@ export default async function BookPage({ params }) {
             Thể loại: <b>{genreVi(book.genre)}</b> | Tình trạng: <StockBadge stock={book.stock} />
           </p>
           <Price book={book} big />
+          {/* Nút sang trang của cuốn này trên web tiệm (xem ảnh to, mô tả đầy đủ, đặt mua).
+              Mở ở tab mới để khách quay lại trang tra cứu dễ dàng. */}
+          {book.url && (
+            <a href={book.url} className="btn store-btn" target="_blank" rel="noopener">
+              Xem trên web của tiệm ↗
+            </a>
+          )}
           <div className="shelf-box">
             <div className="shelf-label">Vị trí trong tiệm</div>
             {book.shelfId ? (
@@ -61,9 +68,6 @@ export default async function BookPage({ params }) {
             </>
           )}
           {book.pages > 0 && <p className="muted">{book.pages} trang</p>}
-          <p>
-            {book.url && <a href={book.url} className="store-link" target="_blank" rel="noopener">Xem trên web của tiệm ↗</a>}
-          </p>
           <Link href="/" className="btn-secondary">← Tìm cuốn khác</Link>
         </div>
       </article>
