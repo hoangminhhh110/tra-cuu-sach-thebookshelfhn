@@ -5,6 +5,8 @@ Web nhỏ dùng **ngay trong tiệm sách**: khách quét mã QR ở cửa, mở
 1. **Tìm nhanh** một cuốn theo tên, tác giả hoặc thể loại (không cần gõ dấu, gõ sai chút vẫn ra), xem giá, còn hàng không, và **nằm ở kệ nào**.
 2. **Nhận gợi ý** nếu chưa biết đọc gì: các danh sách chủ tiệm tuyển chọn (“Mới bắt đầu đọc”, “Sách ngắn”, “Để tặng”, “Kinh điển”) và một quiz 3 câu.
 
+🔗 **Bản đang chạy:** https://tra-cuu-sach-thebookshelfhn.vercel.app/ (Vercel tự cập nhật mỗi khi nhánh `main` có code mới).
+
 Không có giỏ hàng hay thanh toán. Dữ liệu hiện là **32 cuốn mẫu** trong file JSON.
 
 **Giao diện** bám theo web chính thức của tiệm: nền trắng, màu chủ đạo xanh navy (`--accent` ở đầu `app/globals.css`), logo giữa, menu chữ in hoa, thẻ sách ghi "Tên sách - Tác giả", trang chi tiết có đường dẫn "Trang chủ / Thể loại / Tên sách". Muốn đổi màu, sửa các biến ở đầu `app/globals.css`. Muốn dùng logo thật của tiệm (khi chủ tiệm đồng ý), xem chú thích trong `app/layout.js`.
@@ -116,5 +118,5 @@ Với vài trăm, vài nghìn cuốn, cách này chạy tức thì trên điện
 
 - [ ] Nhập dữ liệu thật: xuất sản phẩm từ Sapo ra Excel → chỉnh cột cho khớp `mau-sach.csv` → `npm run import-csv`.
 - [ ] Vẽ sơ đồ tiệm từ ảnh/bản vẽ tay, điền `map` trong `shelves.json`.
-- [ ] Đưa lên mạng bằng [Vercel](https://vercel.com) (miễn phí), in mã QR trỏ tới link đó.
+- [x] Đưa lên mạng bằng [Vercel](https://vercel.com) và làm biển mã QR (file in nằm trong thư mục `qr/` của dự án).
 - [ ] Chuyển dữ liệu sang Supabase để chủ tiệm sửa tồn kho mà không cần sửa file.
