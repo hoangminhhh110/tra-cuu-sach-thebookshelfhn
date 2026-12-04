@@ -5,6 +5,8 @@ Web nhỏ dùng **ngay trong tiệm sách**: khách quét mã QR ở cửa, mở
 1. **Tìm nhanh** một cuốn theo tên, tác giả hoặc thể loại (không cần gõ dấu, gõ sai chút vẫn ra), xem giá, còn hàng không, và **nằm ở kệ nào**.
 2. **Nhận gợi ý** nếu chưa biết đọc gì: các danh sách (“Mới về”, “Chủ tiệm chọn”, “Đang giảm giá”, “Dưới 300.000đ”) và một quiz 2 câu (chủ đề + ngân sách).
 
+🔗 **Bản đang chạy:** https://tra-cuu-sach-thebookshelfhn.vercel.app/ (Vercel tự cập nhật mỗi khi nhánh `main` có code mới).
+
 Không có giỏ hàng hay thanh toán.
 
 **Dữ liệu** lấy từ web của tiệm (Sapo) bằng lệnh `npm run import-sapo` (xem mục [Nhập danh mục sách từ web tiệm](#nhập-danh-mục-sách-từ-web-tiệm)). Repo đang có sẵn 14 cuốn thật để thử. Lưu ý:
@@ -145,5 +147,5 @@ Với vài trăm, vài nghìn cuốn, cách này chạy tức thì trên điện
 - [ ] Chạy `npm run import-sapo` để lấy toàn bộ danh mục sách thật.
 - [ ] Điền vị trí kệ thật (`shelves.json` và `shelfId` của từng cuốn).
 - [ ] Vẽ sơ đồ tiệm từ ảnh/bản vẽ tay, điền `map` trong `shelves.json`.
-- [ ] Đưa lên mạng bằng [Vercel](https://vercel.com) (miễn phí), in mã QR trỏ tới link đó.
+- [x] Đưa lên mạng bằng [Vercel](https://vercel.com) và làm biển mã QR (file in nằm trong thư mục `qr/` của dự án).
 - [ ] Chuyển dữ liệu sang Supabase để chủ tiệm sửa tồn kho mà không cần sửa file.
